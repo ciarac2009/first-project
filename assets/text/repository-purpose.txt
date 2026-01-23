@@ -1,0 +1,4 @@
+A GitHub repository is used to store and organize project files in one place.
+Designers use repositories to manage images, text, and documents for a project.
+GitHub also tracks changes over time, allowing teams to see revisions and
+restore earlier versions if needed.
